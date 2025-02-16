@@ -1,0 +1,34 @@
+Voice : davis (medium)
+
+prompt
+
+Greek mythology, high fantasy illustration, highly detailed, photorealistic, cinematic lighting, style by greg rutkowski
+
+*** lighning ***
+breathtaking masterpiece of art
+highly detailed, photorealistic, cinematic lighting
+
+cinématographique
+fantasy
+
+*** artist *** 
+style by greg rutkowski (fantasy)
+Tyler Jacobson (fantasy)
+
+a lot of skin (seminude)
+
+
+*** scenery ***
+bright grasslands background
+
+
+two people ::
+
+a wide shot of
+*************
+by Boris Vallejo, warrior fighting with a giant orc, man attacking a giant orc, the orc rolls its fists in the air, action scene, --no text, letters, crop images, ugly, tiling, poorly drawn hands, poorly drawn feet, poorly drawn face, out of frame, extra limbs, disfigured, deformed, body out of frame, blurry, bad anatomy, blurred, watermark, grainy, signature, cut off, draft --q 2 --v 4 --ar 3:2
+
+
+
+
+Comic strip 4 frames
