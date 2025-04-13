@@ -1,4 +1,6 @@
-*cover/
-*_source/
-*_post/
+/_source
 *_ImageGenerate
+*.prproj
+*.aep
+*.mp4
+*.avi
