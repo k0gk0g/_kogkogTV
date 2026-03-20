@@ -1,0 +1,11 @@
+For example;
+
+/Imagine prompt: inuyasha, realistic --cref <insert link> --cw 100
+
+*****
+
+Don't use the style term "realistic". Say "photo" and maybe the type of camera or lens etc to get a photographic look, or the name of a photographer or movie studio etc. An image can be "realistic" without being a photograph :p
+
+Also, try using the --niji 6 model. It has a lot more knowledge of anime characters and aesthetics than --v 6. https://docs.midjourney.com/docs/models
+
+100 is the default value of --cw so you don't need to use that, though it doesn't hurt.

@@ -1,6 +1,10 @@
 *cover/
 *_source/
 *_post/
-*_aiGenerated/
+*_template/
+*_ImageGenerate/
 *Adobe Premiere Pro Auto-Save/
+*_video-image-to-ai/
 *.mp4
+*.psd
+*_video-Download/
