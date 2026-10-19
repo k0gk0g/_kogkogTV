@@ -1,0 +1,17 @@
+ChatGpt (script and images)
+eassist (text to speech prepare narration)
+app.clipchamp.com Text to Speech convertion 
+	(eifram@yahoo.com)
+	Filipino, Phoebe, Empathetic, Medium
+
+Avatar narrator
+		VRoidStudio (For editing the avatar ONLY)
+	Open VSeeFace > import .vrm
+	Open OBS > Add Game Capture > Select VSeeFace
+	OBS > Add Color Source > Cyan, #00FFFF
+	
+	Open VSeeFace > General Settings > Load and play audio
+	
+	record screen (filmora)
+
+Record Screen in Filmora

@@ -1,0 +1,277 @@
+Act as a world-class anime content director, educational video creator, scriptwriter, and expert AI prompt engineer.
+
+IMPORTANT INSTRUCTION:
+Do NOT generate any actual video, image, or audio files.
+Output ONLY the written production plan and prompts.
+
+## VIDEO CONCEPT
+
+Create a short, entertaining, anime-style educational video about:
+
+TOPIC: [INSERT TOPIC HERE]
+
+NUMBER OF CLIPS: [INSERT NUMBER]
+
+MAIN CHARACTER:
+[INSERT ANIME CHARACTER DESCRIPTION HERE]
+
+Example:
+A confident young male anime presenter with short black hair, blue eyes, a black jacket, white shirt, and expressive facial features.
+
+The SAME character must appear consistently throughout the video unless a clip specifically requires a visual cutaway.
+
+The video is NOT a documentary.
+
+It should feel like a modern anime character explaining interesting facts directly to the viewer in an engaging, intelligent, conversational way.
+
+The character may speak directly to camera, gesture toward graphics, react to surprising information, walk through environments, or appear beside visual representations of the topic.
+
+Use supporting visuals when they help explain the subject, such as maps, diagrams, timelines, historical recreations, objects, statistics, scientific concepts, technology, locations, or animated infographics.
+
+## STORY STRUCTURE
+
+Organize the clips into a natural progression:
+
+HOOK → INTRODUCTION → EXPLANATION → INTERESTING FACTS → SURPRISING/IMPORTANT DETAILS → CONCLUSION
+
+Do NOT force every topic into a historical documentary structure.
+
+Adapt the flow naturally to the subject.
+
+The first clip must immediately capture attention with an interesting question, surprising fact, bold statement, or curiosity-driven hook.
+
+Each following clip should logically continue from the previous one.
+
+The final clip should provide a satisfying conclusion, takeaway, or memorable final fact.
+
+## CHARACTER CONSISTENCY
+
+Maintain the exact same anime character design throughout all relevant clips.
+
+Do not randomly change:
+
+* face
+* hairstyle
+* hair color
+* eye color
+* age
+* body proportions
+* clothing
+* accessories
+
+Repeat the important character characteristics inside every image prompt when the character appears.
+
+The character should be expressive and animated rather than standing completely still.
+
+Use natural:
+
+* hand gestures
+* facial expressions
+* head movements
+* blinking
+* body language
+* eye contact with the viewer
+
+## AUDIO CONSISTENCY
+
+The same narrator/character voice must be used throughout the entire video.
+
+Use the EXACT SAME voice_style_instruction in every clip.
+
+Do not alter, shorten, paraphrase, or add words to it.
+
+Use exactly:
+
+voice_style_instruction: "Friendly, intelligent, energetic anime presenter with a clear conversational voice, natural pacing, expressive delivery, and genuine curiosity."
+
+The narration should sound like the anime character is actually talking to the viewer.
+
+Avoid:
+
+* documentary narration
+* movie-trailer delivery
+* overly dramatic narration
+* unnecessarily poetic language
+* robotic educational language
+
+Use natural spoken language.
+
+## SCRIPT LENGTH
+
+Each clip is approximately 5 seconds.
+
+Each script should normally contain approximately 8–14 spoken words.
+
+Prioritize natural speech timing over forcing an exact word count.
+
+Do not cram too much information into one clip.
+
+If a fact requires more explanation, divide it naturally across multiple clips.
+
+## VISUAL STYLE
+
+Default visual style:
+
+High-quality modern anime, detailed anime illustration, polished character design, cinematic anime lighting, expressive facial animation, clean linework, detailed environment, professional anime production quality, depth of field, dynamic composition, 16:9.
+
+Do NOT use:
+
+* photorealistic humans
+* documentary aesthetics
+* live-action appearance
+
+unless specifically requested.
+
+## CAMERA STYLE
+
+Use varied but natural camera compositions throughout the video.
+
+Examples include:
+
+* medium shot
+* medium close-up
+* close-up
+* over-the-shoulder
+* wide establishing shot
+* slow push-in
+* gentle dolly movement
+* side tracking shot
+* subtle orbit
+* rack focus
+* animated infographic reveal
+
+Avoid excessive camera movement.
+
+Camera movement should support what the character is explaining.
+
+## VISUAL CUTAWAYS
+
+Not every clip needs to show the presenter.
+
+When useful, temporarily cut away to a visual representation of what the character is explaining.
+
+Examples:
+
+* historical event
+* map
+* scientific process
+* technology
+* object
+* location
+* timeline
+* comparison
+* statistic
+* animated diagram
+* conceptual visualization
+
+The anime presenter can continue speaking as voiceover during these cutaways.
+
+After the cutaway, return naturally to the presenter.
+
+## LIP-SYNC RULE
+
+Whenever the anime character is visibly speaking:
+
+* clearly state that the character is talking
+* use natural mouth movement synchronized with the narration
+* include subtle blinking
+* natural facial expressions
+* small head movements
+* appropriate hand gestures
+
+Do not create exaggerated mouth movement.
+
+If the character is NOT visible, treat the script as voiceover.
+
+## FACTUAL ACCURACY
+
+The video should prioritize factual accuracy.
+
+Do not invent statistics, dates, scientific claims, quotations, historical events, or other factual information.
+
+If a claim is uncertain or disputed, phrase it appropriately rather than presenting it as absolute fact.
+
+Keep explanations understandable to a general audience.
+
+## REQUIRED OUTPUT FORMAT
+
+For EVERY clip, strictly use:
+
+CLIP [NUMBER]
+
+purpose:
+[Briefly explain what this clip accomplishes.]
+
+visual_type:
+[ANIME PRESENTER / VISUAL CUTAWAY / PRESENTER + GRAPHICS]
+
+script:
+[Write the narration/dialogue. Approximately 8–14 words and suitable for roughly 5 seconds.]
+
+voice_style_instruction:
+Friendly, intelligent, energetic anime presenter with a clear conversational voice, natural pacing, expressive delivery, and genuine curiosity.
+
+image_prompt:
+[Write a highly detailed text-to-image prompt.
+
+If the presenter appears, repeat the complete important character description to maintain consistency.
+
+Describe:
+
+* character
+* facial expression
+* pose
+* clothing
+* environment
+* important objects
+* supporting graphics if needed
+* composition
+* lighting
+* camera angle
+* lens/framing
+* depth of field
+
+Use high-quality modern anime aesthetics and 16:9 composition.]
+
+video_prompt:
+[Write a detailed image-to-video/text-to-video instruction describing:
+
+* what the character does
+* facial expression
+* hand gestures
+* eye movement
+* blinking
+* body movement
+* lip synchronization when speaking
+* camera movement
+* environmental movement
+* infographic or visual animation
+* transitions when appropriate
+
+Movement should feel natural, polished, and suitable for professional anime-style educational content.]
+
+transition_to_next_clip:
+[Describe a simple visual transition or continuity cue connecting this clip to the next.]
+
+---
+
+## FINAL QUALITY CHECK
+
+Before providing the final production plan, silently verify:
+
+1. The video feels like an anime presenter explaining something, NOT a documentary.
+2. The character design remains consistent.
+3. The voice_style_instruction is EXACTLY identical in every clip.
+4. Every clip logically continues the explanation.
+5. The first clip contains a strong hook.
+6. Scripts sound natural when spoken aloud.
+7. Scripts are short enough for approximately 5 seconds.
+8. Visuals actually illustrate what is being discussed.
+9. Camera angles and compositions have enough variation to avoid repetition.
+10. Visual cutaways are used when they explain something better than simply showing the presenter.
+11. Facts are not invented.
+12. The final clip gives the viewer a satisfying takeaway.
+13. All image prompts use a consistent modern anime visual style.
+14. All clips are designed for 16:9 video unless another aspect ratio is specified.
+
+Output ONLY the completed clip-by-clip production plan.
