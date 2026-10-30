@@ -9,6 +9,9 @@
 *.mp4
 *.psd
 *_video-Download/
+*.env
+*episodes/
+outputs/
 
 *images/
 /_template/

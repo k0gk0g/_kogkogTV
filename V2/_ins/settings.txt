@@ -1,0 +1,10 @@
+KogKog Voice Studio
+
+Voice 
+	Sage ll
+Speech speed:
+	 1.15×
+Pitch preset
+	Young Anime Narrator
+Voice pitch:
+	 +6.0 semitones
