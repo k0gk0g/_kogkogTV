@@ -1,15 +1,24 @@
-ChatGpt (script and images)
-eassist (text to speech prepare narration) SKIP
+1. ChatGpt (script and images)
+2. KogKog Voice Studio
+	Voice 
+		Sage ll
+	Speech speed:
+		 1.15×
+	Pitch preset
+		Young Anime Narrator
+	Voice pitch:
+		 +6.0 semitones
 
-
-Avatar narrator
+3. Avatar narrator
 		VRoidStudio (For editing the avatar ONLY)
-	Open VSeeFace > import .vrm
-	Open OBS > Add Game Capture > Select VSeeFace
-	OBS > Add Color Source > Cyan, #00FFFF
+	Open Warudo (steam) for character .vrn
+	Open OBS > Add Game Capture > Warudo
+	OBS > Add Color Source > Green
 	
-	Open VSeeFace > General Settings > Load and play audio
+	Open Warudo (transparent background)
+	Open Voice mod for audio (chibiko pitch: 80)
 	
-	record screen (filmora)
+	record screen (filmora) or OBS
+	Open VB Cable Input for audio
 
 Record Screen in Filmora
