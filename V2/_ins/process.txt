@@ -10,15 +10,20 @@
 		 +6.0 semitones
 
 3. Avatar narrator
-		VRoidStudio (For editing the avatar ONLY)
+		skip VRoidStudio (For editing the avatar ONLY)
 	Open Warudo (steam) for character .vrn
 	Open OBS > Add Game Capture > Warudo
 	OBS > Add Color Source > Green
 	
 	Open Warudo (transparent background)
-	Open Voice mod for audio (chibiko pitch: 80)
+		skip Open Voice mod for audio (chibiko pitch: 80)
 	
-	record screen (filmora) or OBS
+		skiprecord screen (filmora) or OBS
 	Open VB Cable Input for audio
 
 Record Screen in Filmora
+
+
+
+Create an image to video on google flow
+
